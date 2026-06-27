@@ -1,13 +1,7 @@
-# Bitacora de bugs y correcciones
+### Bitácora de bugs y correcciones
 
-Usa esta bitacora para registrar errores encontrados durante el desarrollo.
-
-| ID | Fecha | Error encontrado | Archivo o seccion | Causa probable | Solucion aplicada | Estado |
-|---|---|---|---|---|---|---|
-| 1 |  |  |  |  |  | Pendiente |
-| 2 |  |  |  |  |  | Pendiente |
-| 3 |  |  |  |  |  | Pendiente |
-
-## Recomendacion
-
-No borres los errores que encontraste. En programacion, documentar el error y la solucion demuestra proceso tecnico.
+| ID | Fecha      | Error encontrado                                                                  | Archivo o sección       | Causa probable                                           | Solución aplicada                                                                             | Estado    |
+| -- | ---------- | --------------------------------------------------------------------------------- | ----------------------- | -------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------- |
+| 1  | 27/06/2026 | El formulario permitía enviar campos vacíos.                                      | `index.html` / `app.js` | Faltaban validaciones para los campos obligatorios.      | Se agregaron validaciones y mensajes de error antes de enviar el formulario.                  | Corregido |
+| 2  | 27/06/2026 | El teléfono aceptaba letras y una cantidad incorrecta de dígitos.                 | `app.js`                | La validación del campo teléfono era incompleta.         | Se modificó la validación para aceptar únicamente números y exactamente 10 dígitos.           | Corregido |
+| 3  | 27/06/2026 | El formulario no mostraba correctamente el mensaje de éxito después del registro. | `app.js`                | El evento de confirmación no se ejecutaba correctamente. | Se ajustó la lógica de envío para mostrar el mensaje de confirmación y limpiar el formulario. | Corregido |
